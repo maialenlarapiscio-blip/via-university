@@ -26,7 +26,7 @@ Higgsfield, `nano_banana_2`, 4:5, 2k.
 
 `A fictional adult woman in her mid twenties with a short bleached blonde bob and freckles rests the side of her head on a scuffed wooden skateboard deck that lies on a diner table like a plate, eyes wide and looking up toward the can beside her, deadpan and funny. The can stands large and close to the lens on a small cork coaster. Matte olive green walls, dark wooden table, grey linen napkin with fork and knife, a small framed sketch of a hop plant. Washed olive green t-shirt, thin silver chain. Soft warm window light from the left with a gentle fill flash. Wide fisheye lens from table height, strong barrel distortion.`
 
-## 4. Lata gigante (pendiente, sin generar)
+## 4. Lata gigante (Canva, 4:5, original en https://www.canva.com/M/MAHcDhuHRDI)
 
 Proporción 4:5. Subir la foto frontal de la lata como referencia.
 
