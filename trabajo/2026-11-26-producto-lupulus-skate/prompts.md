@@ -53,3 +53,11 @@ En esta carpeta solo hay vistas previas pequeñas de las dos imágenes de Canva.
 
 - Higgsfield: 2 imágenes a 2 créditos, 4 en total. Saldo final 0, plan gratuito.
 - Canva: 2 generaciones con la cuota de IA de la cuenta.
+
+## Versiones HD (añadido después)
+
+Las tres fotos de Canva están ahora en esta carpeta como `-HD.png`, exportadas al doble del tamaño original sin cambiar la proporción (2272 x 2816 y 2528 x 2528). Las vistas previas pequeñas se eliminaron.
+
+Revisión con zoom contra la lata real: en las tres la lata es slim y el logo, "SPARKLING HOP WATER", el icono y las cuatro líneas de la franja verde están bien. En la lata gigante la S final del logo queda al borde de la etiqueta. En el selfie la letra más pequeña sale algo blanda.
+
+No usar la opción de Canva de crear un diseño a partir de la foto: vuelve a dibujar la lata y cambia el logo.
